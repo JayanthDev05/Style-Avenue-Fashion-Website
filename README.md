@@ -1,64 +1,38 @@
-# 👗 Style Avenue – Fashion Shopping Website
 
-Welcome to **Style Avenue**, a modern and elegant fashion shopping website designed using HTML, CSS, and JavaScript.
+# Style Avenue – Fashion Shopping Website
 
-## 🌸 About the Project
+A modern and responsive fashion shopping website designed to provide a smooth and attractive online shopping experience.
 
-Style Avenue is a responsive fashion website where users can explore stylish collections of dresses, tops, sarees, and jeans.
+## About the Project
 
-The website provides a beautiful shopping experience with a premium design and interactive shopping cart.
+Style Avenue is a fashion e-commerce website where users can explore stylish clothing collections through a clean and user-friendly interface.
 
-## ✨ Features
+## Features
 
-- Modern and responsive design
-- Attractive home page with fashion banner
-- About Us section
-- Fashion product collection
-- Product search functionality
-- Category-based product filtering
-- Add to Cart functionality
-- Increase and decrease product quantity
-- Automatic cart total calculation
-- Customer Reviews section
-- Special Offers section
-- Contact section
-- Professional footer
+- Modern and attractive homepage
+- Fashion product collections
+- Product images and details
+- Responsive website design
+- Easy navigation
+- Attractive UI and styling
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrap 5
 
-## 📂 Project Structure
+## Live Demo
 
-```text
-Dress_Shopping_Website/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+Coming Soon
 
-## 🚀 How to Run the Project
+## GitHub Repository
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html`.
-4. Run using Live Server.
-5. Explore the Style Avenue website.
+https://github.com/JayanthDev05/Style-Avenue-Fashion-Website
 
-## 🎯 Project Objective
-
-To develop a professional fashion shopping website using frontend technologies and improve practical knowledge of HTML, CSS, and JavaScript.
-
-## 👩‍💻 Developed By
+## Developer
 
 **Jayanthi P**
 
-Fashion Shopping Website – Style Avenue
-
----
-
-© 2026 Style Avenue. All Rights Reserved.
+Python Full Stack Developer Fresher
